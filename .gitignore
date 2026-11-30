@@ -1,0 +1,10 @@
+# Build output
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# VS Code IntelliSense cache
+.vscode/ipch/
+.vscode/*.db
